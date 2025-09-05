@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact RosterMasters - Get in touch with our team for support, sales, or partnership inquiries">
+    <meta property="og:title" content="Contact Us - RosterMasters">
+    <meta property="og:description" content="Reach out to our team for any questions or support needs">
+    
+    <title>Contact Us - RosterMasters</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Header Container (injected by JavaScript) -->
+    <div id="header-container"></div>
+    
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-floating"></div>
+            <div class="hero-floating"></div>
+            <div class="hero-floating"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Contact Us</h1>
+                    <p class="hero-subtitle">Have questions? We're here to help. Reach out to our team anytime for support, sales inquiries, or partnership opportunities.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section class="section">
+            <div class="container">
+                <div class="grid grid-2">
+                    <!-- Contact Form -->
+                    <div class="card fade-in">
+                        <h2 class="gradient-text">Send us a Message</h2>
+                        <p style="margin-bottom: 3rem; color: var(--text-muted);">Fill out the form below and we'll get back to you within 24 hours.</p>
+                        
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name *</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="your.email@company.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company" class="form-label">Company Name</label>
+                                <input type="text" id="company" name="company" class="form-input" placeholder="Your company name">
+                            </div>
+                            <div class="form-group">
+                                <label for="employees" class="form-label">Number of Employees</label>
+                                <select id="employees" name="employees" class="form-input">
+                                    <option value="">Select range</option>
+                                    <option value="1-10">1-10 employees</option>
+                                    <option value="11-50">11-50 employees</option>
+                                    <option value="51-200">51-200 employees</option>
+                                    <option value="201-500">201-500 employees</option>
+                                    <option value="500+">500+ employees</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Subject *</label>
+                                <select id="subject" name="subject" class="form-input" required>
+                                    <option value="">Select a subject</option>
+                                    <option value="sales">Sales Inquiry</option>
+                                    <option value="demo">Request Demo</option>
+                                    <option value="support">Technical Support</option>
+                                    <option value="billing">Billing Question</option>
+                                    <option value="partnership">Partnership</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message *</label>
+                                <textarea id="message" name="message" class="form-textarea" rows="5" placeholder="Tell us about your scheduling challenges or questions..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                        
+                        <div id="success-message" style="display: none; background: var(--accent-color); color: white; padding: 2rem; border-radius: 15px; margin-top: 2rem; text-align: center;">
+                            <h4 style="color: white; margin-bottom: 1rem;">✅ Message Sent Successfully!</h4>
+                            <p style="margin-bottom: 0;">Thank you for contacting us! We'll get back to you within 24 hours.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Information -->
+                    <div class="fade-in-delay-1">
+                        <div class="card">
+                            <h3 class="gradient-text">Get in Touch</h3>
+                            <p style="margin-bottom: 3rem; color: var(--text-muted);">Choose the best way to reach us based on your needs.</p>
+                            
+                            <div class="glass" style="padding: 2rem; border-radius: 15px; margin-bottom: 2rem;">
+                                <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                                    <div class="card-icon" style="width: 50px; height: 50px; margin-right: 1rem; margin-bottom: 0;">📧</div>
+                                    <div>
+                                        <h4>Email</h4>
+                                        <p style="margin-bottom: 0; color: var(--primary-light);">hello@rostermasters.org</p>
+                                    </div>
+                                </div>
+                                <p style="color: var(--text-muted); margin-bottom: 0;">General inquiries and support - We respond within 4 hours</p>
+                            </div>
+                            
+                            <div class="glass" style="padding: 2rem; border-radius: 15px; margin-bottom: 2rem;">
+                                <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                                    <div class="card-icon" style="width: 50px; height: 50px; margin-right: 1rem; margin-bottom: 0;">📞</div>
+                                    <div>
+                                        <h4>Phone</h4>
+                                        <p style="margin-bottom: 0; color: var(--primary-light);">+1 (800) 888-1234</p>
+                                    </div>
+                                </div>
+                                <p style="color: var(--text-muted); margin-bottom: 0;">Monday - Friday, 9 AM - 6 PM PST</p>
+                            </div>
+                            
+                            <div class="glass" style="padding: 2rem; border-radius: 15px; margin-bottom: 2rem;">
+                                <div style="display: flex; align-items: center; margin-bottom: 1rem;">
+                                    <div class="card-icon" style="width: 50px; height: 50px; margin-right: 1rem; margin-bottom: 0;">💬</div>
+                                    <div>
+                                        <h4>Live Chat</h4>
+                                        <p style="margin-bottom: 0; color: var(--primary-light);">Available on our website</p>
+                                    </div>
+                                </div>
+                                <p style="color: var(--text-muted); margin-bottom: 0;">Instant support during business hours</p>
+                            </div>
+                        </div>
+                        
+                        <div class="card" style="text-align: center;">
+                            <div class="card-icon" style="margin: 0 auto 2rem;">🚀</div>
+                            <h3 class="gradient-text">Ready to Get Started?</h3>
+                            <p style="margin-bottom: 2rem;">See how RosterMasters can transform your scheduling process with a personalized demo.</p>
+                            <a href="/pricing/" class="btn btn-primary" style="margin-bottom: 1rem;">Start Free Trial</a>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 0;">No credit card required • 14-day free trial</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Office Locations -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Our Global Presence</h2>
+                <div class="grid grid-3">
+                    <div class="card fade-in">
+                        <div style="text-align: center; margin-bottom: 2rem;">
+                            <div class="card-icon" style="margin: 0 auto 1rem;">🌉</div>
+                            <h4 class="gradient-text">San Francisco</h4>
+                            <p style="color: var(--text-muted);">Global Headquarters</p>
+                        </div>
+                        <div class="glass" style="padding: 1.5rem; border-radius: 15px; text-align: center;">
+                            <p style="margin-bottom: 0.5rem;">123 Tech Street</p>
+                            <p style="margin-bottom: 0.5rem;">San Francisco, CA 94105</p>
+                            <p style="margin-bottom: 0; color: var(--text-muted);">United States</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card fade-in-delay-1">
+                        <div style="text-align: center; margin-bottom: 2rem;">
+                            <div class="card-icon" style="margin: 0 auto 1rem;">🍁</div>
+                            <h4 class="gradient-text">Toronto</h4>
+                            <p style="color: var(--text-muted);">North American Operations</p>
+                        </div>
+                        <div class="glass" style="padding: 1.5rem; border-radius: 15px; text-align: center;">
+                            <p style="margin-bottom: 0.5rem;">456 Innovation Ave</p>
+                            <p style="margin-bottom: 0.5rem;">Toronto, ON M5V 3A8</p>
+                            <p style="margin-bottom: 0; color: var(--text-muted);">Canada</p>
+                        </div>
+                    </div>
+                    
+                    <div class="card fade-in-delay-2">
+                        <div style="text-align: center; margin-bottom: 2rem;">
+                            <div class="card-icon" style="margin: 0 auto 1rem;">🇬🇧</div>
+                            <h4 class="gradient-text">London</h4>
+                            <p style="color: var(--text-muted);">European Operations</p>
+                        </div>
+                        <div class="glass" style="padding: 1.5rem; border-radius: 15px; text-align: center;">
+                            <p style="margin-bottom: 0.5rem;">789 Business Road</p>
+                            <p style="margin-bottom: 0.5rem;">London EC2A 4DP</p>
+                            <p style="margin-bottom: 0; color: var(--text-muted);">United Kingdom</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Support Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">24/7 Support</h2>
+                <div class="card" style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <h3 class="gradient-text">We're Here When You Need Us</h3>
+                    <p style="font-size: 1.1rem; margin-bottom: 3rem;">Our customer success team is available around the clock to ensure your scheduling never stops.</p>
+                    
+                    <div class="grid grid-3">
+                        <div class="glass" style="padding: 2rem; border-radius: 15px;">
+                            <div class="card-icon" style="margin: 0 auto 1rem;">⏱️</div>
+                            <h4>24/7 Availability</h4>
+                            <p>Round-the-clock support for critical issues</p>
+                        </div>
+                        <div class="glass" style="padding: 2rem; border-radius: 15px;">
+                            <div class="card-icon" style="margin: 0 auto 1rem;">🎯</div>
+                            <h4>< 1 Hour Response</h4>
+                            <p>Fast response times for all support requests</p>
+                        </div>
+                        <div class="glass" style="padding: 2rem; border-radius: 15px;">
+                            <div class="card-icon" style="margin: 0 auto 1rem;">🏆</div>
+                            <h4>99% Satisfaction</h4>
+                            <p>Consistently high customer satisfaction ratings</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer Container (injected by JavaScript) -->
+    <div id="footer-container"></div>
+    
+    <!-- JavaScript -->
+    <script src="../js/header.js"></script>
+    <script src="../js/footer.js"></script>
+    
+    <!-- Form and Animation Scripts -->
+    <script>
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Hide form and show success message
+            this.style.display = 'none';
+            document.getElementById('success-message').style.display = 'block';
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Initialize animations on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const fadeElements = document.querySelectorAll('.fade-in, .fade-in-delay-1, .fade-in-delay-2');
+            fadeElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'all 1s ease-out';
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>

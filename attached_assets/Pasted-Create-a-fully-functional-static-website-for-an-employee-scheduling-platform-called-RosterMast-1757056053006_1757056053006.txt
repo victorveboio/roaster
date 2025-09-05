@@ -1,0 +1,124 @@
+Create a fully functional **static website** for an employee scheduling platform called **RosterMasters** on the domain **rostermasters.org**.
+
+Use only:
+- **HTML**, **CSS**, and **JavaScript**
+- Do NOT use Tailwind or external frameworks
+- Inject **header**, **footer**, and **pricing/plan cards** through **JavaScript**
+- Design must be **mobile-first and responsive**, with special focus on a well-structured **responsive header menu**
+
+---
+
+🎯 Brand Purpose:
+RosterMasters is a clean, professional SaaS brand offering powerful scheduling tools for small-to-medium-sized businesses. Its goal is to increase productivity and employee satisfaction by simplifying shift planning.
+
+---
+
+🎨 Design Direction:
+- **Visual Style**: Corporate minimalism with modern UI elements
+- **Color Palette**:
+  - Primary: Royal Blue `#1A73E8`
+  - Accent: Emerald Green `#34A853`
+  - Background: Light Gray `#F5F6FA`
+  - Text: Charcoal `#333333`
+- **Typography**:
+  - Headers: `Poppins` (bold)
+  - Body: `Roboto` (regular)
+
+---
+
+📁 File Structure:
+Each page should reside in its own folder with `index.html`:
+- `/index.html` — Homepage
+- `/features/index.html` — Key Features
+- `/pricing/index.html` — Subscription Plans
+- `/about/index.html` — Company Info
+- `/contact/index.html` — Contact Form
+- `/privacy/index.html` — Privacy Policy
+- `/terms/index.html` — Terms & Conditions
+
+---
+
+📱 Responsive Header (Mobile-First):
+- Logo on the left, hamburger menu on the right
+- Mobile menu expands as dropdown
+- On desktop, menu items show inline
+- Pages: Home, Features, Pricing, About, Contact
+
+Inject via: `/js/header.js`
+
+---
+
+🏠 Homepage (`/index.html`) Sections:
+1. **Hero Section**
+   - Headline: “Optimized Schedules for Every Employee”
+   - Subtext: “Smart shift planning that improves productivity and team satisfaction.”
+   - CTA: “Start Free Trial” → `/pricing/`
+   - Background: Abstract vector or light animation
+
+2. **Features Summary**
+   - Cards with icons and hover effect:
+     - Smart Scheduling Engine
+     - Time-Off Conflict Detection
+     - Team Availability Dashboard
+     - Mobile-Friendly Interface
+
+3. **Industries We Serve**
+   - Cards or icons for: Retail, Hospitality, Healthcare, Warehousing
+
+4. **Testimonials**
+   - Quote carousel or scrolling cards with 3–4 real quotes
+
+5. **CTA Section**
+   - Re-engagement section with a strong message and CTA:
+     - “Simplify Scheduling Today”
+     - Button: “Try RosterMasters Free”
+
+---
+
+💰 Pricing Page (`/pricing/index.html`)
+Inject the pricing table through `/js/plans.js`.
+
+3 Plans in cards:
+- **Basic** — $19/month — Up to 10 users
+- **Pro** — $49/month — Unlimited users, analytics
+- **Enterprise** — Custom quote — Dedicated support, integrations
+
+Each card has:
+- Plan name
+- Features list
+- “Choose Plan” button
+
+---
+
+📞 Contact Page (`/contact/index.html`)
+- Contact form: Name, Email, Message
+- Success message on submit
+- Contact Info Sidebar:
+  - Email: hello@rostermasters.org
+  - Phone: +1 (800) 888-1234
+  - Optional embedded Google Map
+
+---
+
+📦 JavaScript Injection Points
+- `/js/header.js` → responsive menu and nav
+- `/js/footer.js` → footer links and info
+- `/js/plans.js` → pricing cards
+- Optional: `/js/features.js` → homepage feature cards
+
+---
+
+🧰 Technical Specs:
+- Fully responsive layout using media queries
+- Mobile-first design
+- No Tailwind or CSS frameworks
+- SEO-friendly HTML tags (`<section>`, `<article>`, `<header>`, etc.)
+- Meta tags, alt text, OG tags included
+- Accessible forms and navigation
+- Clean code structure ready for deployment (Netlify, Vercel, etc.)
+
+---
+
+📦 Deliverables:
+A static, creative, mobile-friendly, and professional website for **rostermasters.org**, with JS-injected layout components and responsive UI/UX — optimized for scheduling SaaS.
+
